@@ -1,0 +1,5 @@
+{
+  "name": "Interview Prep AI",
+  "description": "An application for job placement coaches to upload a spreadsheet of interview records, extract information for a specific company, and generate a concise summary for job seekers using AI.",
+  "requestFramePermissions": []
+}
